@@ -1,51 +1,80 @@
-                                 Currency Exchange Application
+Currency Exchange Application
 
-A full-stack web application featuring JWT authentication and a real-time currency converter. Built with ASP.NET Core 8 (Backend) and React + Vite (Frontend).
+A full-stack web application that provides secure JWT-based authentication and real-time currency conversion. The backend is built with ASP.NET Core 8 Web API, while the frontend uses React 18 with Vite for a fast and modern user experience.
 
 📸 Application Screenshots
-1. Public Page (No Auth Required)
+1. Public Landing Page
+Accessible without authentication.
+
 2. Login Page
-3. Secured Currency Converter Page (Auth Required)
+Secure user authentication using JWT.
 
+3. Currency Converter Dashboard
+Protected page available only to authenticated users.
 
-🔐 Sample Credentials (Task 1)
-You can log in using these predefined credentials stored in appsettings.json:
-Username : admin	 
-Password : Password@123
-	           
+🔐 Demo Credentials
+Use the following credentials to access the application. These are configured in appsettings.json.
 
-🛠️ Tech Stack
-    Backend: ASP.NET Core 8 Web API, JWT Bearer Authentication
-    Frontend: React 18, Vite, React Router DOM, Axios
-    External API: Open Currency API (supports 150+ currencies including BDT)
+Field	        Value
+Username	    admin
+Password	    Password@123
 
+🛠️ Technology Stack
 
-🚀 Project Setup Instructions
+Backend
+ASP.NET Core 8 Web API
+JWT Bearer Authentication
+RESTful API
+
+Frontend
+React 18
+Vite
+React Router DOM
+Axios
+External Service
+Open Currency API
+Supports 150+ international currencies, including BDT (Bangladeshi Taka)
+
+🚀 Getting Started
 Prerequisites
-    .NET 8 SDK installed
-    Node.js (v18 or higher) installed
+Ensure the following software is installed on your machine:
 
+.NET 8 SDK
+Node.js (v18 or later)
+npm (included with Node.js)
 1. Clone the Repository
-git clone <your-github-repo-link>cd CurrencyExchangeApp
+git clone <your-github-repository-url>
+cd CurrencyExchangeApp
+2. Run the Backend API
 
-2. Run the Backend
-Open a terminal and navigate to the API folder:
+Open a terminal and navigate to the API project.
 cd CurrencyExchangeApi
 dotnet restore
 dotnet run
 
-Such as: 
+Example
 cd ~/Desktop/CurrencyExchangeApp/CurrencyExchangeApi
 dotnet run
+The API will start and display its local URL (for example, https://localhost:5001).
 
-4. Run the Frontend (in a new terminal tab)
-Navigate to the client folder:
+3. Run the Frontend
+Open a new terminal and navigate to the client application.
 cd client
 npm install
 npm run dev
 
-Such as:
+Example
 cd ~/Desktop/CurrencyExchangeApp/client
+npm install
 npm run dev
- 
+The Vite development server will start and display the application URL (typically http://localhost:5173).
 
+📌 Features
+JWT-based Authentication
+Protected Routes
+Real-Time Currency Conversion
+Supports 150+ Currencies
+Responsive User Interface
+React + ASP.NET Core Architecture
+RESTful API Integration
+Secure Token Validation
