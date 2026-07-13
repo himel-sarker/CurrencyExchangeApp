@@ -1,4 +1,4 @@
-                                                                      Currency Exchange Application
+                                 Currency Exchange Application
 
 A full-stack web application featuring JWT authentication and a real-time currency converter. Built with ASP.NET Core 8 (Backend) and React + Vite (Frontend).
 
