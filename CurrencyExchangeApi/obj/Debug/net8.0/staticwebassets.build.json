@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Rnqsd8nuxrJtlQuxBBBWtLd16UTYk7Xcq0gBMp1o64k=",
+  "Source": "CurrencyExchangeApi",
+  "BasePath": "_content/CurrencyExchangeApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
